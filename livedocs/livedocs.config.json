@@ -1,0 +1,29 @@
+{
+  "watch": {
+    "include": [
+      "src/cli/index.ts",
+      "src/generator/docGenerator.ts",
+      "src/store/docStore.ts",
+      "src/parser/typescriptParser.ts",
+      "src/server/app.ts"
+    ],
+    "exclude": ["node_modules", "dist", ".livedocs", "**/*.test.*", "**/*.spec.*"],
+    "debounceMs": 300
+  },
+  "generation": {
+    "model": "claude-sonnet-4-20250514",
+    "maxApiCallsPerMinute": 10,
+    "batchSize": 5,
+    "generateExamples": true,
+    "docTypes": ["overview", "functions", "relationships"]
+  },
+  "server": {
+    "port": 4040,
+    "openBrowserOnStart": true
+  },
+  "languages": {
+    "typescript": { "parser": "typescript-ast" },
+    "python": { "parser": "regex" },
+    "default": { "parser": "generic" }
+  }
+}

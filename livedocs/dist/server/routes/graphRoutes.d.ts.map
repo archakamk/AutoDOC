@@ -1,0 +1,1 @@
+{"version":3,"file":"graphRoutes.d.ts","sourceRoot":"","sources":["../../../src/server/routes/graphRoutes.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,MAAM,EAAE,MAAM,SAAS,CAAC;AAEjC,OAAO,EAAE,eAAe,EAAE,MAAM,mCAAmC,CAAC;AAEpE;;;GAGG;AACH,wBAAgB,iBAAiB,CAAC,QAAQ,EAAE,eAAe,EAAE,WAAW,EAAE,MAAM,GAAG,MAAM,CAgDxF"}
